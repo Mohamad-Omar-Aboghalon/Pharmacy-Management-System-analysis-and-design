@@ -1,7 +1,7 @@
 # 💊 Pharmacy Management System
 <img width="1672" height="941" alt="صيدلي يعمل على نظام إدارة الصيدلية" src="https://github.com/user-attachments/assets/b6b39bf8-3247-462e-af57-5c46947b42b5" />
 
-[live Demo](https://mohamad-omar-aboghalon.github.io/Pharmacy-Management-System-analysis-and-design/)
+[live Demo](https://mohamad-omar-aboghalon.github.io/Pharmacy-Management-System-analysis-and-design/) (username: admin, password: admin123)
 
 A front-end web application for managing a pharmacy's medicines, suppliers, purchases, sales and stock levels.
 Built with **vanilla HTML, CSS and JavaScript** (no frameworks, no build step) and designed to match the
